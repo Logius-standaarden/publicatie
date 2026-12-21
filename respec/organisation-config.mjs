@@ -135,10 +135,24 @@ const organisationConfig = {
       title: "Algemene voorwaarden Logius"
     },
     "AuthZEN": {
-      date: "September 6, 2024 ",
+      date: "September 6, 2024",
       href: "https://openid.net/specs/authorization-api-1_0-01.html",
       publisher: "OpenID",
       title: "Authorization API 1.0 – draft 01"
+    },
+    "NLgov AuthZEN": {
+      authors: ["Michiel Trimpe"],
+      date: "June 25, 2026",
+      href: "https://gitdocumentatie.logius.nl/publicatie/ftv/authzen/1.0.0/",
+      publisher: "Logius",
+      title: "NLgov Profile for OpenID AuthZEN Authorization API"
+    },
+    "ADL": {
+      authors: ["Maikel Hofman","Guus van der Meer","Michiel Trimpe"],
+      date: "June 25, 2026",
+      href: "https://gitdocumentatie.logius.nl/publicatie/ftv/adl/1.0.0/",
+      publisher: "Logius",
+      title: "Authorization Decision Log"
     },
     "AVG": {
       date: "April 27, 2016",
